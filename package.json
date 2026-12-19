@@ -1,0 +1,48 @@
+{
+  "name": "nodo-mcp",
+  "version": "0.4.0",
+  "description": "Read-only MCP server for NODO yield-bearing assets, loans against them, and lending market rates.",
+  "license": "MIT",
+  "mcpName": "io.github.sowmya-netizen/nodo",
+  "homepage": "https://github.com/sowmya-netizen/nodo-mcp",
+  "bugs": {
+    "url": "https://github.com/sowmya-netizen/nodo-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "nodo",
+    "yield",
+    "lending"
+  ],
+  "type": "module",
+  "bin": {
+    "nodo-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc",
+    "pretest": "tsc",
+    "test": "node --test dist/*.test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sowmya-netizen/nodo-mcp.git"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.5",
+    "typescript": "^7.0.2"
+  }
+}
